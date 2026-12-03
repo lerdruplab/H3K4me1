@@ -5,7 +5,7 @@ A collection of scripts used for manuscript: Extensive H3K4me1 domains safeguard
 | Figure | File | Description |
 | --- | --- | --- |
 | 2e, 2f, S2f & S3c | ADDmutAnalysis.sh, ADDmutAnalysis.R | Integration of H3K4me1 and DNA methylation data from a DNMT3A-L ADD mutant |
-| S2d & S2e | CD1BL6plots_downsampled.R | Comparative correlation analysis of Swiss and C57BL/6 mouse strains, to support interchangeable use in downstream analyses |
+| S2d & S2e | CD1BL6plots_downsampled.R | Comparative correlation analysis of Swiss and C57BL/6 mouse strains, to support use in downstream analyses |
 | 3a, 3b, 3c, 3e, 3f, 3g & S3c | mixturemodel_collected_5kpb.Rmd, mixturemodel_result_plots.Rmd | Mixture model-based classification of genome-wide 5 kb bins for individual histone modifications, with accompanying alluvial plots illustrating state transitions from the P10 to MII oocyte stage |
 
 | File | Description |
