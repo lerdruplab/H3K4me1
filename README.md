@@ -15,7 +15,5 @@ A collection of scripts used for manuscript: Extensive H3K4me1 domains safeguard
 
 
 ### Dependencies 
-| Category | Software |
-| --- | --- |
-| R packages | tidyverse (v2.0.0), ggplot2 (v4.0.1), pcamethods (v1.94.0), corrplot (v0.95), fBasics (v4041.97), mixtools (v2.0.1), ggalluvial (v0.12.6), ggrepel (v0.9.6) | 
-| Other software | BEDTools(v2.30.0), Bismark (v0.24.2), seqtk (v1.4), bowtie2 (v.2.4.2) | 
+R packages: tidyverse (v2.0.0), ggplot2 (v4.0.1), pcamethods (v1.94.0), corrplot (v0.95), fBasics (v4041.97), mixtools (v2.0.1), ggalluvial (v0.12.6), ggrepel (v0.9.6) 
+Other software: BEDTools(v2.30.0), Bismark (v0.24.2), seqtk (v1.4), bowtie2 (v.2.4.2)
