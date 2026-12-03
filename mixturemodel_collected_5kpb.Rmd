@@ -5,6 +5,7 @@ library(mixtools)
 ```
 
 Loading in all data to make a collected dataframe
+Matrices with readcounts were obtained using BEDtools multicov
 ```{r}
 collected_df1 <- read.table("collected_5kbpmatrix_rawReadCounts.txt",
                             header = TRUE,
